@@ -1,6 +1,6 @@
 # Changchun He
 
-I develop statistical learning methods for time series classification, with a focus on multiview representations, interpretable feature extraction, and industrial fault diagnosis.
+My research focuses on time series analysis (including classification, clustering, forecasting, and regression), multiview learning, representation learning, and feature engineering. You can reach me at [scholarhcc@163.com](mailto:scholarhcc@163.com).
 
 [ORCID](https://orcid.org/0000-0002-0506-8632)
 
